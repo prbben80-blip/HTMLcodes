@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+    <head>
+ <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width">
+        <title>🏥🩺💊 My 
+        Doctor's Appointment💊🩺🏥</title>  
+             
+    </head>
+    <body>
+        <h1>My Doctor's Appointment💊🩺🥼🏥</h1>
+ <p> Fill in the details of your doctor's appointment here.</p> 
+ <hr>
+ <form>
+    <fieldset>
+        <legend>Personal Details</legend>
+<label>Your name</label>
+<input type="text" id="name" placeholder= "Enter your full name"><br><br>
+<label>Patient ID</label>
+<input type="password" id="pid" placeholder="Your secret id"><br><br>
+<label>Date of Birth</label>
+<input type="date" id="dob"><br><br>
+    </fieldset>
+    <br>
+<fieldset>
+    <legend>Your Visit</legend>
+    <label>Choose your doctor🥼</label>
+    <select id="doctor">
+        <option value="">Select your doctor</option>
+        <option value="Dr. Smith">Dr. Smith (general)</option>
+        <option value="Dr. Johnson">Dr. Johnson (Teeth)</option>
+        <option value="Dr. Lee">Dr. Lee (eyes)</option>  
+        <label>Why are you visiting</label>
+        <input type="radio"name="reason" value="Fever">Fever<br>
+        <input type="radio"name="reason" value="Cold">Cold<br>
+        <input type="radio"name="reason" value="Checkup">Checkup<br>
+        <input type="radio"name="reason" value="Tooth">Tooth Pain<br><br>
+        <label>Any notes for the Doctor</label>
+        <textarea id="notes" placeholder="e.g. I have had a sore throat for 2 days"></textarea><br><br>
+</fieldset>
+<br>
+<fieldset>
+    <legend>Preferred Visit Day</legend>
+    <input type="checkbox" value="Monday">Monday<br>
+    <input type="checkbox" value="Wednesday">Wednesday<br>
+    <input type="checkbox" value="Friday">Friday<br>
+</fieldset>
+<br>
+<input typde="submit" value="Book my appointment">
+ </form>      
+    </body>
+
+</html>
